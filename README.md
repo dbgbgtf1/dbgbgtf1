@@ -1,5 +1,5 @@
 - 👋  Hi, I’m dbgbgtf,or you can just CALL_ME_DBG
-- 👀  I’m interested in Linux,c
+- 👀  I’m interested in windows edr, binary, c, asm
 - Contacts:  
       qq:88665013  
       blog:dbgtf.org  
